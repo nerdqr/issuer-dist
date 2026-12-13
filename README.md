@@ -7,8 +7,7 @@
 
 | Платформа | Файл |
 |---|---|
-| macOS на M1, M2, M3, M4 и новее | TrueMark macOS Apple Silicon.app |
-| macOS на Intel | TrueMark macOS Intel.app |
+| macOS на Apple Silicon или Intel | TrueMark macOS.app |
 | Windows 10/11 x64 | TrueMark Windows.exe |
 | Windows на ARM64 | TrueMark Windows ARM.exe |
 | Linux x86-64 | TrueMark Linux |
